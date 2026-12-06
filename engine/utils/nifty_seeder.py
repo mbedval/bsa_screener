@@ -346,7 +346,7 @@ def sync_nifty500_master_files(data_dir: str = "data", verbose: bool = True) -> 
     return True
 
 
-def prune_database_non_nifty500(db_path: str, verbose: bool = True) -> int:
+def prune_database_non_nifty500(db_path: str, verbose: bool = True, data_dir: str = None) -> int:
     """
     Deletes any legacy master records in the SQLite database that are not part
     of the Nifty 500 universe (or preserved index benchmarks).
@@ -360,7 +360,11 @@ def prune_database_non_nifty500(db_path: str, verbose: bool = True) -> int:
 
     try:
         # Load active Nifty 500 tickers from data/tickers_production.csv
-        data_dir = os.path.dirname(db_path)
+        if not data_dir:
+            data_dir = os.path.join(
+                os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                "data",
+            )
         t_prod = os.path.join(data_dir, "tickers_production.csv")
         allowed_tickers = set()
 
@@ -371,6 +375,12 @@ def prune_database_non_nifty500(db_path: str, verbose: bool = True) -> int:
                     sym = (r.get("ticker") or "").strip().upper()
                     if sym:
                         allowed_tickers.add(sym)
+
+        if not allowed_tickers:
+            if verbose:
+                print(f"  [!] Skipping non-Nifty-500 prune: '{t_prod}' not found or empty.")
+            conn.close()
+            return 0
 
         # Check existing ticker_master
         cur.execute("SELECT ticker FROM ticker_master")

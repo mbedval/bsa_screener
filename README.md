@@ -37,10 +37,16 @@ bsa_screener/
 ## 2. Setup & Installation
 
 ### A. Database Initialization
-Ensure PostgreSQL is running, then run `bsa_db_backup.sql` (the Golden Master Baseline) to initialize all master metadata tables (including `derivative_history`), system configuration settings, and mapping translations:
+Initialize the SQLite database (`data/bsa_db.sqlite3`) and seed all master metadata tables (Nifty 500 tickers, F&O stocks/indices, sectors, watchlists, users, system configs, and mappings) in a single command:
 
 ```bash
-PGPASSWORD=jmbxdbpassword psql -h 192.168.1.18 -U jmbxdbuser -d bsa_db -f bsa_db_backup.sql
+python init.py
+```
+
+To wipe any existing SQLite database and rebuild from scratch:
+
+```bash
+python init.py --reset
 ```
 
 ### B. Python Virtual Environment Setup

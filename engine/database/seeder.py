@@ -74,21 +74,22 @@ def get_sqlite_path() -> str:
     return path
 
 
-def load_csv_files(file_suffix: str, data_dir: str = "data", verbose: bool = True) -> bool:
+def load_csv_files(file_suffix: str, data_dir: str = "data", verbose: bool = True, offline: bool = False) -> bool:
     """
     Scans data_dir for files matching *<file_suffix> (e.g. '_sample.csv' or '_production.csv')
     and seeds them into corresponding SQLite tables.
-    Pulls and synchronizes the official Nifty 500 stock universe from NSE.
+    Pulls and synchronizes the official Nifty 500 stock universe from NSE unless offline=True.
     """
     load_dotenv()
 
     # Automatically pull and synchronize Nifty 500 master datasets
-    try:
-        from engine.utils.nifty_seeder import sync_nifty500_master_files
-        sync_nifty500_master_files(data_dir=data_dir, verbose=verbose)
-    except Exception as sync_nifty_err:
-        if verbose:
-            print(f"  [!] Nifty 500 master sync note: {sync_nifty_err}")
+    if not offline:
+        try:
+            from engine.utils.nifty_seeder import sync_nifty500_master_files
+            sync_nifty500_master_files(data_dir=data_dir, verbose=verbose)
+        except Exception as sync_nifty_err:
+            if verbose:
+                print(f"  [!] Nifty 500 master sync note: {sync_nifty_err}")
 
     db_path = get_sqlite_path()
     csv_pattern = os.path.join(data_dir, f"*{file_suffix}")
@@ -227,13 +228,14 @@ def load_csv_files(file_suffix: str, data_dir: str = "data", verbose: bool = Tru
                 print(f"  [!] Warning synchronizing sector master: {sync_err}")
             conn.rollback()
 
-        # Prune legacy non-Nifty-500 stocks from database
-        try:
-            from engine.utils.nifty_seeder import prune_database_non_nifty500
-            prune_database_non_nifty500(db_path=db_path, verbose=verbose)
-        except Exception as prune_err:
-            if verbose:
-                print(f"  [!] Warning pruning non-Nifty-500 stocks: {prune_err}")
+        # Prune legacy non-Nifty-500 stocks from database (when seeding production Nifty 500 list)
+        if file_suffix == "_production.csv":
+            try:
+                from engine.utils.nifty_seeder import prune_database_non_nifty500
+                prune_database_non_nifty500(db_path=db_path, verbose=verbose, data_dir=data_dir)
+            except Exception as prune_err:
+                if verbose:
+                    print(f"  [!] Warning pruning non-Nifty-500 stocks: {prune_err}")
 
         cursor.close()
         conn.close()

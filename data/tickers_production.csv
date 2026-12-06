@@ -1,502 +1,501 @@
 ticker,company_name,is_fno,sector,index_memberships,exchange,updated_at
-360ONE,360 ONE WAM Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ABB,ABB India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ACC,ACC Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ACMESOLAR,ACME Solar Holdings Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AIAENG,AIA Engineering Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-APLAPOLLO,APL Apollo Tubes Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AUBANK,AU Small Finance Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AWL,AWL Agri Business Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AADHARHFC,Aadhar Housing Finance Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AARTIIND,Aarti Industries Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AAVAS,Aavas Financiers Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ABBOTINDIA,Abbott India Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ACE,Action Construction Equipment Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ACUTAAS,Acutaas Chemicals Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ADANIENSOL,Adani Energy Solutions Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ADANIENT,Adani Enterprises Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ADANIGREEN,Adani Green Energy Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,True,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ADANIPOWER,Adani Power Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ATGL,Adani Total Gas Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ABCAPITAL,Aditya Birla Capital Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ABREL,Aditya Birla Real Estate Ltd.,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ABSLAMC,Aditya Birla Sun Life AMC Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CPPLUS,Aditya Infotech Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AEGISLOG,Aegis Logistics Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AEGISVOPAK,Aegis Vopak Terminals Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AETHER,Aether Industries Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AFCONS,Afcons Infrastructure Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AFFLE,Affle 3i Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AJANTPHARM,Ajanta Pharmaceuticals Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ALKEM,Alkem Laboratories Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ABDL,Allied Blenders and Distillers Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ARE&M,Amara Raja Energy & Mobility Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AMBER,Amber Enterprises India Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AMBUJACEM,Ambuja Cements Ltd.,True,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ANANDRATHI,Anand Rathi Wealth Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ANANTRAJ,Anant Raj Ltd.,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ANGELONE,Angel One Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ANTHEM,Anthem Biosciences Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ANURAS,Anupam Rasayan India Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-APARINDS,Apar Industries Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-APOLLOTYRE,Apollo Tyres Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-APTUS,Aptus Value Housing Finance India Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ASAHIINDIA,Asahi India Glass Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ASHOKLEY,Ashok Leyland Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ASIANPAINT,Asian Paints Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ASTERDM,Aster DM Quality Care Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ASTRAL,Astral Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ATHERENERG,Ather Energy Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ATUL,Atul Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AUROPHARMA,Aurobindo Pharma Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AIIL,Authum Investment & Infrastructure Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AVANTIFEED,Avanti Feeds Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-DMART,Avenue Supermarts Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AXISBANK,Axis Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-AZAD,Azad Engineering Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BEML,BEML Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BLS,BLS International Services Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BSE,BSE Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BAGMANE,Bagmane Prime Office REIT,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BAJAJ-AUTO,Bajaj Auto Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BAJFINANCE,Bajaj Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BAJAJFINSV,Bajaj Finserv Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BAJAJHLDNG,Bajaj Holdings & Investment Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BAJAJHFL,Bajaj Housing Finance Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BALKRISIND,Balkrishna Industries Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BALRAMCHIN,Balrampur Chini Mills Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BANDHANBNK,Bandhan Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BANKBARODA,Bank of Baroda,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BANKINDIA,Bank of India,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MAHABANK,Bank of Maharashtra,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BATAINDIA,Bata India Ltd.,False,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BELRISE,Belrise Industries Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BERGEPAINT,Berger Paints India Ltd.,False,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BHARATCOAL,Bharat Coking Coal Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BDL,Bharat Dynamics Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BEL,Bharat Electronics Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BHARATFORG,Bharat Forge Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BHEL,Bharat Heavy Electricals Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BPCL,Bharat Petroleum Corporation Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BHARTIARTL,Bharti Airtel Ltd.,True,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BHARTIHEXA,Bharti Hexacom Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GROWW,Billionbrains Garage Ventures Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BIOCON,Biocon Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BSOFT,Birlasoft Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BBOX,Black Box Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BLUESTARCO,Blue Star Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BOSCHLTD,Bosch Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-FIRSTCRY,Brainbees Solutions Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BRIGADE,Brigade Enterprises Ltd.,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BRITANNIA,Britannia Industries Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-BIRET,Brookfield India Real Estate Trust,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CCL,CCL Products (I) Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CESC,CESC Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CGPOWER,CG Power and Industrial Solutions Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CIEINDIA,CIE Automotive India Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CRISIL,CRISIL Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CANFINHOME,Can Fin Homes Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CANBK,Canara Bank,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CANHLIFE,Canara HSBC Life Insurance Company Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CAPLIPOINT,Caplin Point Laboratories Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CGCL,Capri Global Capital Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CARBORUNIV,Carborundum Universal Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CARTRADE,Cartrade Tech Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CASTROLIND,Castrol India Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CEATLTD,Ceat Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CEMPRO,Cemindia Projects Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CENTRALBK,Central Bank of India,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CDSL,Central Depository Services (India) Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CMPDI,Central Mine Planning & Design Institute Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CHAMBLFERT,Chambal Fertilizers & Chemicals Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CHENNPETRO,Chennai Petroleum Corporation Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CHOICEIN,Choice International Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CHOLAHLDNG,Cholamandalam Financial Holdings Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CHOLAFIN,Cholamandalam Investment and Finance Company Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CIPLA,Cipla Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CUB,City Union Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CLEANMAX,Clean Max Enviro Energy Solutions Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CLEAN,Clean Science and Technology Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-COALINDIA,Coal India Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-COCHINSHIP,Cochin Shipyard Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-COFORGE,Coforge Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-COHANCE,Cohance Lifesciences Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-COLPAL,Colgate Palmolive (India) Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CAMS,Computer Age Management Services Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CONCORDBIO,Concord Biotech Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CONCOR,Container Corporation of India Ltd.,True,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-COROMANDEL,Coromandel International Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CRAFTSMAN,Craftsman Automation Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CREDITACC,CreditAccess Grameen Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CROMPTON,Crompton Greaves Consumer Electricals Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CUMMINSIND,Cummins India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CUPID,Cupid Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-CYIENT,Cyient Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-DLF,DLF Ltd.,True,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-DOMS,DOMS Industries Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-DABUR,Dabur India Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-DALBHARAT,Dalmia Bharat Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-DATAPATTNS,Data Patterns (India) Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-DEEPAKFERT,Deepak Fertilisers & Petrochemicals Corp. Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-DEEPAKNTR,Deepak Nitrite Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-DELHIVERY,Delhivery Ltd.,True,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-DEVYANI,Devyani International Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-DIVISLAB,Divi's Laboratories Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-DIXON,Dixon Technologies (India) Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LALPATHLAB,Dr. Lal Path Labs Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-DRREDDY,Dr. Reddy's Laboratories Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-EIDPARRY,E.I.D. Parry (India) Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-EIHOTEL,EIH Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-EMBASSY,EMBASSY OFFICE PARKS REIT,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-EICHERMOT,Eicher Motors Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ELECON,Elecon Engineering Co. Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ELGIEQUIP,Elgi Equipments Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-EMAMILTD,Emami Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-EMCURE,Emcure Pharmaceuticals Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-EMMVEE,Emmvee Photovoltaic Power Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ENDURANCE,Endurance Technologies Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ENGINERSIN,Engineers India Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ESCORTS,Escorts Kubota Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ETERNAL,Eternal Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-EXIDEIND,Exide Industries Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NYKAA,FSN E-Commerce Ventures Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-FEDERALBNK,Federal Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-FACT,Fertilisers and Chemicals Travancore Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-FINCABLES,Finolex Cables Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-FSL,Firstsource Solutions Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-FIVESTAR,Five-Star Business Finance Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-FORCEMOT,Force Motors Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-FORTIS,Fortis Healthcare Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-FRACTAL,Fractal Analytics Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GAIL,GAIL (India) Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GVT&D,GE Vernova T&D India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GMRAIRPORT,GMR Airports Ltd.,True,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GABRIEL,Gabriel India Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GALLANTT,Gallantt Ispat Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GRSE,Garden Reach Shipbuilders & Engineers Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GICRE,General Insurance Corporation of India,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GILLETTE,Gillette India Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GLAND,Gland Pharma Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GLAXO,Glaxosmithkline Pharmaceuticals Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GLENMARK,Glenmark Pharmaceuticals Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MEDANTA,Global Health Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GPIL,Godawari Power & Ispat Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GODFRYPHLP,Godfrey Phillips India Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GODREJCP,Godrej Consumer Products Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GODREJIND,Godrej Industries Ltd.,False,Diversified,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GODREJPROP,Godrej Properties Ltd.,True,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GRANULES,Granules India Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GRAPHITE,Graphite India Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GRASIM,Grasim Industries Ltd.,True,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GRAVITA,Gravita India Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GESHIP,Great Eastern Shipping Co. Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-FLUOROCHEM,Gujarat Fluorochemicals Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-GMDCLTD,Gujarat Mineral Development Corporation Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HBLENGINE,HBL Engineering Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HCLTECH,HCL Technologies Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HDBFS,HDB Financial Services Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HDFCAMC,HDFC Asset Management Company Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HDFCBANK,HDFC Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HDFCLIFE,HDFC Life Insurance Company Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HEGAM,HEG Advanced Materials Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HEGRAPHITE,HEG Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HFCL,HFCL Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HAVELLS,Havells India Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HEROMOTOCO,Hero MotoCorp Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HEXT,Hexaware Technologies Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HSCL,Himadri Speciality Chemical Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HINDALCO,Hindalco Industries Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HAL,Hindustan Aeronautics Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HINDCOPPER,Hindustan Copper Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HINDPETRO,Hindustan Petroleum Corporation Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HINDUNILVR,Hindustan Unilever Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HINDZINC,Hindustan Zinc Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-POWERINDIA,Hitachi Energy India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HOMEFIRST,Home First Finance Company India Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HONASA,Honasa Consumer Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HONAUT,Honeywell Automation India Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HUDCO,Housing & Urban Development Corporation Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-HYUNDAI,Hyundai Motor India Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ICICIBANK,ICICI Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ICICILIFE,ICICI Life Insurance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ICICIGI,ICICI Lombard General Insurance Company Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ICICIAMC,ICICI Prudential Asset Management Company Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IDBI,IDBI Bank Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IDFCFIRSTB,IDFC First Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IFCI,IFCI Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IIFL,IIFL Finance Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-INOXINDIA,INOX India Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IRB,IRB Infrastructure Developers Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IRCON,IRCON International Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ITCHOTELS,ITC Hotels Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ITC,ITC Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ITI,ITI Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-INDIACEM,India Cements Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-INDIAMART,Indiamart Intermesh Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-INDIANB,Indian Bank,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IEX,Indian Energy Exchange Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-INDHOTEL,Indian Hotels Co. Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IOC,Indian Oil Corporation Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IOB,Indian Overseas Bank,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IRCTC,Indian Railway Catering And Tourism Corporation Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IRFC,Indian Railway Finance Corporation Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IREDA,Indian Renewable Energy Development Agency Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IGL,Indraprastha Gas Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-INDUSTOWER,Indus Towers Ltd.,True,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-INDUSINDBK,IndusInd Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NAUKRI,Info Edge (India) Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-INFY,Infosys Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-INOXWIND,Inox Wind Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-INTELLECT,Intellect Design Arena Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-INDIGO,InterGlobe Aviation Ltd.,True,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IGIL,International Gemological Institute Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IKS,Inventurus Knowledge Solutions Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IPCALAB,Ipca Laboratories Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JKCEMENT,J.K. Cement Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JBMA,JBM Auto Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JKTYRE,JK Tyre & Industries Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JMFINANCIL,JM Financial Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JSWCEMENT,JSW Cement Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JSWENERGY,JSW Energy Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JSWINFRA,JSW Infrastructure Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JSWSTEEL,JSW Steel Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JAINREC,Jain Resource Recycling Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JPPOWER,Jaiprakash Power Ventures Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-J&KBANK,Jammu & Kashmir Bank Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JINDALSAW,Jindal Saw Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JSL,Jindal Stainless Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JINDALSTEL,Jindal Steel Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JIOFIN,Jio Financial Services Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JUBLFOOD,Jubilant Foodworks Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JUBLINGREA,Jubilant Ingrevia Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JWL,Jupiter Wagons Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-JYOTICNC,Jyoti CNC Automation Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KPRMILL,K.P.R. Mill Ltd.,False,Textiles,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KEI,KEI Industries Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KPITTECH,KPIT Technologies Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KSB,KSB Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KAJARIACER,Kajaria Ceramics Ltd.,False,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KPIL,Kalpataru Projects International Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KALYANKJIL,Kalyan Jewellers India Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KARURVYSYA,Karur Vysya Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KAYNES,Kaynes Technology India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KEC,Kec International Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KFINTECH,Kfin Technologies Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KIRLOSBROS,Kirloskar Brothers Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KIRLOSENG,Kirloskar Oil Eng Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KOTAKBANK,Kotak Mahindra Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-KIMS,Krishna Institute of Medical Sciences Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LTF,L&T Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LTTS,L&T Technology Services Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LGEINDIA,LG Electronics India Ltd.,False,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LICHSGFIN,LIC Housing Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LTFOODS,LT Foods Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LTM,LTM Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LT,Larsen & Toubro Ltd.,True,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LAURUSLABS,Laurus Labs Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LEMONTREE,Lemon Tree Hotels Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LENSKART,Lenskart Solutions Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LICI,Life Insurance Corporation of India,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LINDEINDIA,Linde India Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LLOYDSME,Lloyds Metals And Energy Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LODHA,Lodha Developers Ltd.,True,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-LUPIN,Lupin Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MMTC,MMTC Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MRF,MRF Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MTARTECH,MTAR Technologies Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MGL,Mahanagar Gas Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-M&MFIN,Mahindra & Mahindra Financial Services Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-M&M,Mahindra & Mahindra Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MANAPPURAM,Manappuram Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MRPL,Mangalore Refinery & Petrochemicals Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MANKIND,Mankind Pharma Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MARICO,Marico Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MARUTI,Maruti Suzuki India Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MFSL,Max Financial Services Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MAXHEALTH,Max Healthcare Institute Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MAZDOCK,Mazagoan Dock Shipbuilders Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MEESHO,Meesho Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MINDACORP,Minda Corporation Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MSUMI,Motherson Sumi Wiring India Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MOTILALOFS,Motilal Oswal Financial Services Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MPHASIS,MphasiS Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MCX,Multi Commodity Exchange of India Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MUTHOOTFIN,Muthoot Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NATCOPHARM,NATCO Pharma Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NBCC,NBCC (India) Ltd.,True,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NCC,NCC Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NHPC,NHPC Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NLCINDIA,NLC India Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NMDC,NMDC Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NSLNISP,NMDC Steel Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NTPCGREEN,NTPC Green Energy Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NTPC,NTPC Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NH,Narayana Hrudayalaya Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NATIONALUM,National Aluminium Co. Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NAVA,Nava Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NAVINFLUOR,Navin Fluorine International Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NESTLEIND,Nestle India Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NETWEB,Netweb Technologies India Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NEULANDLAB,Neuland Laboratories Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NAM-INDIA,Nippon Life India Asset Management Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NUVAMA,Nuvama Wealth Management Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NUVOCO,Nuvoco Vistas Corporation Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-OBEROIRLTY,Oberoi Realty Ltd.,True,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ONGC,Oil & Natural Gas Corporation Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-OIL,Oil India Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-OLAELEC,Ola Electric Mobility Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-OLECTRA,Olectra Greentech Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PAYTM,One 97 Communications Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ONESOURCE,Onesource Specialty Pharma Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-OFSS,Oracle Financial Services Software Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-POLICYBZR,PB Fintech Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PCBL,PCBL Chemical Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PGEL,PG Electroplast Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PIIND,PI Industries Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PNBHOUSING,PNB Housing Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PTCIL,PTC Industries Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PVRINOX,PVR INOX Ltd.,False,Media Entertainment & Publication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PAGEIND,Page Industries Ltd.,True,Textiles,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PARADEEP,Paradeep Phosphates Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PATANJALI,Patanjali Foods Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PERSISTENT,Persistent Systems Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PETRONET,Petronet LNG Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PHOENIXLTD,Phoenix Mills Ltd.,True,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PWL,Physicswallah Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PIDILITIND,Pidilite Industries Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PINELABS,Pine Labs Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PIRAMALFIN,Piramal Finance Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PPLPHARMA,Piramal Pharma Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-POLYMED,Poly Medicure Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-POLYCAB,Polycab India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-POONAWALLA,Poonawalla Fincorp Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PFC,Power Finance Corporation Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-POWERGRID,Power Grid Corporation of India Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PREMIERENE,Premier Energies Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PRESTIGE,Prestige Estates Projects Ltd.,True,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PFOCUS,Prime Focus Ltd.,False,Media Entertainment & Publication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PRIVISCL,Privi Speciality Chemicals Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-PNB,Punjab National Bank,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RRKABEL,R R Kabel Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RBLBANK,RBL Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RECLTD,REC Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RHIM,RHI MAGNESITA INDIA LTD.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RITES,RITES Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RADICO,Radico Khaitan Ltd,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RVNL,Rail Vikas Nigam Ltd.,True,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RAILTEL,Railtel Corporation Of India Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RAINBOW,Rainbow Childrens Medicare Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RKFORGE,Ramkrishna Forgings Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-REDINGTON,Redington Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RELIANCE,Reliance Industries Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RPOWER,Reliance Power Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RUBICON,Rubicon Research Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SBICARD,SBI Cards and Payment Services Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SBILIFE,SBI Life Insurance Company Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SJVN,SJVN Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SHRIPISTON,SPR Auto Technologies Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SRF,SRF Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SAGILITY,Sagility Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SAILIFE,Sai Life Sciences Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SAMMAANCAP,Sammaan Capital Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-MOTHERSON,Samvardhana Motherson International Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SANSERA,Sansera Engineering Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SARDAEN,Sarda Energy and Minerals Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SCHAEFFLER,Schaeffler India Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SCHNEIDER,Schneider Electric Infrastructure Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SCI,Shipping Corporation of India Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SHREECEM,Shree Cement Ltd.,True,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SHRIRAMFIN,Shriram Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SHYAMMETL,Shyam Metalics and Energy Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ENRIN,Siemens Energy India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SIEMENS,Siemens Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SIGNATURE,Signatureglobal (India) Ltd.,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SOBHA,Sobha Ltd.,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SOLARINDS,Solar Industries India Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SONACOMS,Sona BLW Precision Forgings Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-STARHEALTH,Star Health and Allied Insurance Company Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SBIN,State Bank of India,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SAIL,Steel Authority of India Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-STLTECH,Sterlite Technologies Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SUMICHEM,Sumitomo Chemical India Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SUNPHARMA,Sun Pharmaceutical Industries Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SUNTV,Sun TV Network Ltd.,False,Media Entertainment & Publication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SUNDARMFIN,Sundaram Finance Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SUPREMEIND,Supreme Industries Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SUZLON,Suzlon Energy Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SWANCORP,Swan Corp Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SWIGGY,Swiggy Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SYNGENE,Syngene International Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-SYRMA,Syrma SGS Technology Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TBOTEK,TBO Tek Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TDPOWERSYS,TD Power Systems Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TVSMOTOR,TVS Motor Company Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TATACAP,Tata Capital Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TATACHEM,Tata Chemicals Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TATACOMM,Tata Communications Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TCS,Tata Consultancy Services Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TATACONSUM,Tata Consumer Products Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TATAELXSI,Tata Elxsi Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TATAINVEST,Tata Investment Corporation Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TMCV,Tata Motors Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TMPV,Tata Motors Passenger Vehicles Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TATAPOWER,Tata Power Co. Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TATASTEEL,Tata Steel Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TATATECH,Tata Technologies Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TTML,Tata Teleservices (Maharashtra) Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TECHM,Tech Mahindra Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TECHNOE,Techno Electric & Engineering Company Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TEGA,Tega Industries Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TEJASNET,Tejas Networks Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TENNIND,Tenneco Clean Air India Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-THANGAMAYL,Thangamayil Jewellery Ltd.,False,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-NIACL,The New India Assurance Company Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-RAMCOCEM,The Ramco Cements Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-THERMAX,Thermax Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TIMKEN,Timken India Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TITAGARH,Titagarh Rail Systems Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TITAN,Titan Company Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TORNTPHARM,Torrent Pharmaceuticals Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TORNTPOWER,Torrent Power Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TARIL,Transformers And Rectifiers (India) Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TRENT,Trent Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TRIDENT,Trident Ltd.,False,Textiles,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TRITURBINE,Triveni Turbine Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-TIINDIA,Tube Investments of India Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-UCOBANK,UCO Bank,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-UNOMINDA,UNO Minda Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-UPL,UPL Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-UTIAMC,UTI Asset Management Company Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ULTRACEMCO,UltraTech Cement Ltd.,True,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-UNIONBANK,Union Bank of India,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-UBL,United Breweries Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-UNITDSPR,United Spirits Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-URBANCO,Urban Company Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-USHAMART,Usha Martin Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-VTL,Vardhman Textiles Ltd.,False,Textiles,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-VBL,Varun Beverages Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-VAML,Vedanta Aluminium Metal Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-VISL,Vedanta Iron and Steel Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-VEDL,Vedanta Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-VOGL,Vedanta Oil and Gas Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-VEDPOWER,Vedanta Power Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-VIJAYA,Vijaya Diagnostic Centre Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-VMM,Vishal Mega Mart Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-IDEA,Vodafone Idea Ltd.,True,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-VOLTAS,Voltas Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-WAAREEENER,Waaree Energies Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-WELCORP,Welspun Corp Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-WELSPUNLIV,Welspun Living Ltd.,False,Textiles,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-WHIRLPOOL,Whirlpool of India Ltd.,False,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-WIPRO,Wipro Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-WOCKPHARMA,Wockhardt Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-YESBANK,Yes Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ZFCVINDIA,ZF Commercial Vehicle Control Systems India Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ZEEL,Zee Entertainment Enterprises Ltd.,False,Media Entertainment & Publication,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ZENTEC,Zen Technologies Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ZENSARTECH,Zensar Technolgies Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ZYDUSLIFE,Zydus Lifesciences Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ZYDUSWELL,Zydus Wellness Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
-ECLERX,eClerx Services Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-11-27 14:53:49
+360ONE,360 ONE WAM Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ABB,ABB India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ACC,ACC Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ACMESOLAR,ACME Solar Holdings Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AIAENG,AIA Engineering Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+APLAPOLLO,APL Apollo Tubes Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AUBANK,AU Small Finance Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AWL,AWL Agri Business Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AADHARHFC,Aadhar Housing Finance Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AARTIIND,Aarti Industries Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AAVAS,Aavas Financiers Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ABBOTINDIA,Abbott India Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ACE,Action Construction Equipment Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ACUTAAS,Acutaas Chemicals Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ADANIENSOL,Adani Energy Solutions Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ADANIENT,Adani Enterprises Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ADANIGREEN,Adani Green Energy Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,True,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ADANIPOWER,Adani Power Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ATGL,Adani Total Gas Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ABCAPITAL,Aditya Birla Capital Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ABREL,Aditya Birla Real Estate Ltd.,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ABSLAMC,Aditya Birla Sun Life AMC Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CPPLUS,Aditya Infotech Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AEGISLOG,Aegis Logistics Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AEGISVOPAK,Aegis Vopak Terminals Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AETHER,Aether Industries Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AFCONS,Afcons Infrastructure Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AFFLE,Affle 3i Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AJANTPHARM,Ajanta Pharmaceuticals Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ALKEM,Alkem Laboratories Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ABDL,Allied Blenders and Distillers Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ARE&M,Amara Raja Energy & Mobility Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AMBER,Amber Enterprises India Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AMBUJACEM,Ambuja Cements Ltd.,True,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ANANDRATHI,Anand Rathi Wealth Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ANANTRAJ,Anant Raj Ltd.,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ANGELONE,Angel One Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ANTHEM,Anthem Biosciences Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ANURAS,Anupam Rasayan India Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+APARINDS,Apar Industries Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+APOLLOTYRE,Apollo Tyres Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+APTUS,Aptus Value Housing Finance India Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ASAHIINDIA,Asahi India Glass Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ASHOKLEY,Ashok Leyland Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ASIANPAINT,Asian Paints Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ASTERDM,Aster DM Quality Care Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ASTRAL,Astral Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ATHERENERG,Ather Energy Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ATUL,Atul Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AUROPHARMA,Aurobindo Pharma Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AIIL,Authum Investment & Infrastructure Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AVANTIFEED,Avanti Feeds Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+DMART,Avenue Supermarts Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AXISBANK,Axis Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+AZAD,Azad Engineering Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BEML,BEML Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BLS,BLS International Services Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BSE,BSE Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BAGMANE,Bagmane Prime Office REIT,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BAJAJ-AUTO,Bajaj Auto Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BAJFINANCE,Bajaj Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BAJAJFINSV,Bajaj Finserv Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BAJAJHFL,Bajaj Housing Finance Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BALKRISIND,Balkrishna Industries Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BALRAMCHIN,Balrampur Chini Mills Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BANDHANBNK,Bandhan Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BANKBARODA,Bank of Baroda,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BANKINDIA,Bank of India,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MAHABANK,Bank of Maharashtra,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BATAINDIA,Bata India Ltd.,False,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BELRISE,Belrise Industries Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BERGEPAINT,Berger Paints India Ltd.,False,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BHARATCOAL,Bharat Coking Coal Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BDL,Bharat Dynamics Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BEL,Bharat Electronics Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BHARATFORG,Bharat Forge Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BHEL,Bharat Heavy Electricals Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BPCL,Bharat Petroleum Corporation Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BHARTIARTL,Bharti Airtel Ltd.,True,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BHARTIHEXA,Bharti Hexacom Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GROWW,Billionbrains Garage Ventures Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BIOCON,Biocon Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BSOFT,Birlasoft Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BBOX,Black Box Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BLUESTARCO,Blue Star Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BOSCHLTD,Bosch Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+FIRSTCRY,Brainbees Solutions Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BRIGADE,Brigade Enterprises Ltd.,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BRITANNIA,Britannia Industries Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+BIRET,Brookfield India Real Estate Trust,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CCL,CCL Products (I) Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CESC,CESC Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CGPOWER,CG Power and Industrial Solutions Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CIEINDIA,CIE Automotive India Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CRISIL,CRISIL Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CANFINHOME,Can Fin Homes Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CANBK,Canara Bank,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CANHLIFE,Canara HSBC Life Insurance Company Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CAPLIPOINT,Caplin Point Laboratories Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CGCL,Capri Global Capital Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CARBORUNIV,Carborundum Universal Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CARTRADE,Cartrade Tech Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CASTROLIND,Castrol India Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CEATLTD,Ceat Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CEMPRO,Cemindia Projects Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CENTRALBK,Central Bank of India,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CDSL,Central Depository Services (India) Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CMPDI,Central Mine Planning & Design Institute Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CHAMBLFERT,Chambal Fertilizers & Chemicals Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CHENNPETRO,Chennai Petroleum Corporation Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CHOICEIN,Choice International Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CHOLAHLDNG,Cholamandalam Financial Holdings Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CHOLAFIN,Cholamandalam Investment and Finance Company Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CIPLA,Cipla Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CUB,City Union Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CLEANMAX,Clean Max Enviro Energy Solutions Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CLEAN,Clean Science and Technology Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+COALINDIA,Coal India Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+COCHINSHIP,Cochin Shipyard Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+COFORGE,Coforge Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+COHANCE,Cohance Lifesciences Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+COLPAL,Colgate Palmolive (India) Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CAMS,Computer Age Management Services Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CONCORDBIO,Concord Biotech Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CONCOR,Container Corporation of India Ltd.,True,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+COROMANDEL,Coromandel International Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CRAFTSMAN,Craftsman Automation Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CREDITACC,CreditAccess Grameen Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CROMPTON,Crompton Greaves Consumer Electricals Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CUMMINSIND,Cummins India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CUPID,Cupid Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+CYIENT,Cyient Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+DLF,DLF Ltd.,True,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+DOMS,DOMS Industries Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+DABUR,Dabur India Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+DALBHARAT,Dalmia Bharat Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+DATAPATTNS,Data Patterns (India) Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+DEEPAKFERT,Deepak Fertilisers & Petrochemicals Corp. Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+DEEPAKNTR,Deepak Nitrite Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+DELHIVERY,Delhivery Ltd.,True,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+DEVYANI,Devyani International Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+DIVISLAB,Divi's Laboratories Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+DIXON,Dixon Technologies (India) Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LALPATHLAB,Dr. Lal Path Labs Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+DRREDDY,Dr. Reddy's Laboratories Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+EIDPARRY,E.I.D. Parry (India) Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+EIHOTEL,EIH Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+EMBASSY,EMBASSY OFFICE PARKS REIT,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+EICHERMOT,Eicher Motors Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ELECON,Elecon Engineering Co. Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ELGIEQUIP,Elgi Equipments Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+EMAMILTD,Emami Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+EMCURE,Emcure Pharmaceuticals Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+EMMVEE,Emmvee Photovoltaic Power Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ENDURANCE,Endurance Technologies Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ENGINERSIN,Engineers India Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ESCORTS,Escorts Kubota Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ETERNAL,Eternal Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+EXIDEIND,Exide Industries Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NYKAA,FSN E-Commerce Ventures Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+FEDERALBNK,Federal Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+FACT,Fertilisers and Chemicals Travancore Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+FINCABLES,Finolex Cables Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+FSL,Firstsource Solutions Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+FIVESTAR,Five-Star Business Finance Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+FORCEMOT,Force Motors Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+FORTIS,Fortis Healthcare Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+FRACTAL,Fractal Analytics Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GAIL,GAIL (India) Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GVT&D,GE Vernova T&D India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GMRAIRPORT,GMR Airports Ltd.,True,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GABRIEL,Gabriel India Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GALLANTT,Gallantt Ispat Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GRSE,Garden Reach Shipbuilders & Engineers Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GICRE,General Insurance Corporation of India,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GILLETTE,Gillette India Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GLAND,Gland Pharma Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GLAXO,Glaxosmithkline Pharmaceuticals Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GLENMARK,Glenmark Pharmaceuticals Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MEDANTA,Global Health Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GPIL,Godawari Power & Ispat Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GODFRYPHLP,Godfrey Phillips India Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GODREJCP,Godrej Consumer Products Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GODREJIND,Godrej Industries Ltd.,False,Diversified,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GODREJPROP,Godrej Properties Ltd.,True,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GRANULES,Granules India Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GRAPHITE,Graphite India Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GRASIM,Grasim Industries Ltd.,True,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GRAVITA,Gravita India Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GESHIP,Great Eastern Shipping Co. Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+FLUOROCHEM,Gujarat Fluorochemicals Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+GMDCLTD,Gujarat Mineral Development Corporation Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HBLENGINE,HBL Engineering Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HCLTECH,HCL Technologies Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HDBFS,HDB Financial Services Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HDFCAMC,HDFC Asset Management Company Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HDFCBANK,HDFC Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HDFCLIFE,HDFC Life Insurance Company Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HEGAM,HEG Advanced Materials Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HFCL,HFCL Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HAVELLS,Havells India Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HEROMOTOCO,Hero MotoCorp Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HEXT,Hexaware Technologies Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HSCL,Himadri Speciality Chemical Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HINDALCO,Hindalco Industries Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HAL,Hindustan Aeronautics Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HINDCOPPER,Hindustan Copper Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HINDPETRO,Hindustan Petroleum Corporation Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HINDUNILVR,Hindustan Unilever Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HINDZINC,Hindustan Zinc Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+POWERINDIA,Hitachi Energy India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HOMEFIRST,Home First Finance Company India Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HONASA,Honasa Consumer Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HONAUT,Honeywell Automation India Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HUDCO,Housing & Urban Development Corporation Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+HYUNDAI,Hyundai Motor India Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ICICIBANK,ICICI Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ICICILIFE,ICICI Life Insurance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ICICIGI,ICICI Lombard General Insurance Company Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ICICIAMC,ICICI Prudential Asset Management Company Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IDBI,IDBI Bank Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IDFCFIRSTB,IDFC First Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IFCI,IFCI Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IIFL,IIFL Finance Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+INOXINDIA,INOX India Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IRB,IRB Infrastructure Developers Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IRCON,IRCON International Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ITCHOTELS,ITC Hotels Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ITC,ITC Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ITI,ITI Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+INDIACEM,India Cements Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+INDIAMART,Indiamart Intermesh Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+INDIANB,Indian Bank,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IEX,Indian Energy Exchange Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+INDHOTEL,Indian Hotels Co. Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IOC,Indian Oil Corporation Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IOB,Indian Overseas Bank,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IRCTC,Indian Railway Catering And Tourism Corporation Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IRFC,Indian Railway Finance Corporation Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IREDA,Indian Renewable Energy Development Agency Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IGL,Indraprastha Gas Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+INDUSTOWER,Indus Towers Ltd.,True,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+INDUSINDBK,IndusInd Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NAUKRI,Info Edge (India) Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+INFY,Infosys Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+INOXWIND,Inox Wind Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+INTELLECT,Intellect Design Arena Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+INDIGO,InterGlobe Aviation Ltd.,True,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IGIL,International Gemological Institute Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IKS,Inventurus Knowledge Solutions Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IPCALAB,Ipca Laboratories Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JKCEMENT,J.K. Cement Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JBMA,JBM Auto Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JKTYRE,JK Tyre & Industries Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JMFINANCIL,JM Financial Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JSWCEMENT,JSW Cement Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JSWENERGY,JSW Energy Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JSWINFRA,JSW Infrastructure Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JSWSTEEL,JSW Steel Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JAINREC,Jain Resource Recycling Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JPPOWER,Jaiprakash Power Ventures Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+J&KBANK,Jammu & Kashmir Bank Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JINDALSAW,Jindal Saw Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JSL,Jindal Stainless Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JINDALSTEL,Jindal Steel Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JIOFIN,Jio Financial Services Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JUBLFOOD,Jubilant Foodworks Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JUBLINGREA,Jubilant Ingrevia Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JWL,Jupiter Wagons Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+JYOTICNC,Jyoti CNC Automation Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KPRMILL,K.P.R. Mill Ltd.,False,Textiles,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KEI,KEI Industries Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KPITTECH,KPIT Technologies Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KSB,KSB Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KAJARIACER,Kajaria Ceramics Ltd.,False,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KPIL,Kalpataru Projects International Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KALYANKJIL,Kalyan Jewellers India Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KARURVYSYA,Karur Vysya Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KAYNES,Kaynes Technology India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KEC,Kec International Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KFINTECH,Kfin Technologies Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KIRLOSBROS,Kirloskar Brothers Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KIRLOSENG,Kirloskar Oil Eng Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KOTAKBANK,Kotak Mahindra Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+KIMS,Krishna Institute of Medical Sciences Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LTF,L&T Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LTTS,L&T Technology Services Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LGEINDIA,LG Electronics India Ltd.,False,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LICHSGFIN,LIC Housing Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LTFOODS,LT Foods Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LTM,LTM Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LT,Larsen & Toubro Ltd.,True,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LAURUSLABS,Laurus Labs Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LEMONTREE,Lemon Tree Hotels Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LENSKART,Lenskart Solutions Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LICI,Life Insurance Corporation of India,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LINDEINDIA,Linde India Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LLOYDSME,Lloyds Metals And Energy Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LODHA,Lodha Developers Ltd.,True,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+LUPIN,Lupin Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MMTC,MMTC Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MRF,MRF Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MTARTECH,MTAR Technologies Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MGL,Mahanagar Gas Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+M&MFIN,Mahindra & Mahindra Financial Services Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+M&M,Mahindra & Mahindra Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MANAPPURAM,Manappuram Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MRPL,Mangalore Refinery & Petrochemicals Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MANKIND,Mankind Pharma Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MARICO,Marico Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MARUTI,Maruti Suzuki India Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MFSL,Max Financial Services Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MAXHEALTH,Max Healthcare Institute Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MAZDOCK,Mazagoan Dock Shipbuilders Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MEESHO,Meesho Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MINDACORP,Minda Corporation Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MSUMI,Motherson Sumi Wiring India Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MOTILALOFS,Motilal Oswal Financial Services Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MPHASIS,MphasiS Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MCX,Multi Commodity Exchange of India Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MUTHOOTFIN,Muthoot Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NATCOPHARM,NATCO Pharma Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NBCC,NBCC (India) Ltd.,True,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NCC,NCC Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NHPC,NHPC Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NLCINDIA,NLC India Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NMDC,NMDC Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NSLNISP,NMDC Steel Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NTPCGREEN,NTPC Green Energy Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NTPC,NTPC Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NH,Narayana Hrudayalaya Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NATIONALUM,National Aluminium Co. Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NAVA,Nava Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NAVINFLUOR,Navin Fluorine International Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NESTLEIND,Nestle India Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NETWEB,Netweb Technologies India Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NEULANDLAB,Neuland Laboratories Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NAM-INDIA,Nippon Life India Asset Management Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NUVAMA,Nuvama Wealth Management Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NUVOCO,Nuvoco Vistas Corporation Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+OBEROIRLTY,Oberoi Realty Ltd.,True,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ONGC,Oil & Natural Gas Corporation Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+OIL,Oil India Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+OLAELEC,Ola Electric Mobility Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+OLECTRA,Olectra Greentech Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PAYTM,One 97 Communications Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ONESOURCE,Onesource Specialty Pharma Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+OFSS,Oracle Financial Services Software Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+POLICYBZR,PB Fintech Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PCBL,PCBL Chemical Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PGEL,PG Electroplast Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PIIND,PI Industries Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PNBHOUSING,PNB Housing Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PTCIL,PTC Industries Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PVRINOX,PVR INOX Ltd.,False,Media Entertainment & Publication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PAGEIND,Page Industries Ltd.,True,Textiles,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PARADEEP,Paradeep Phosphates Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PATANJALI,Patanjali Foods Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PERSISTENT,Persistent Systems Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PETRONET,Petronet LNG Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PHOENIXLTD,Phoenix Mills Ltd.,True,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PWL,Physicswallah Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PIDILITIND,Pidilite Industries Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PINELABS,Pine Labs Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PIRAMALFIN,Piramal Finance Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PPLPHARMA,Piramal Pharma Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+POLYMED,Poly Medicure Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+POLYCAB,Polycab India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+POONAWALLA,Poonawalla Fincorp Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PFC,Power Finance Corporation Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+POWERGRID,Power Grid Corporation of India Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PREMIERENE,Premier Energies Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PRESTIGE,Prestige Estates Projects Ltd.,True,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PFOCUS,Prime Focus Ltd.,False,Media Entertainment & Publication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PRIVISCL,Privi Speciality Chemicals Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+PNB,Punjab National Bank,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RRKABEL,R R Kabel Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RBLBANK,RBL Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RECLTD,REC Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RHIM,RHI MAGNESITA INDIA LTD.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RITES,RITES Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RADICO,Radico Khaitan Ltd,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RVNL,Rail Vikas Nigam Ltd.,True,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RAILTEL,Railtel Corporation Of India Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RAINBOW,Rainbow Childrens Medicare Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RKFORGE,Ramkrishna Forgings Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+REDINGTON,Redington Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RELIANCE,Reliance Industries Ltd.,True,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RPOWER,Reliance Power Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RUBICON,Rubicon Research Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SBICARD,SBI Cards and Payment Services Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SBILIFE,SBI Life Insurance Company Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SJVN,SJVN Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SHRIPISTON,SPR Auto Technologies Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SRF,SRF Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SAGILITY,Sagility Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SAILIFE,Sai Life Sciences Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SAMMAANCAP,Sammaan Capital Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+MOTHERSON,Samvardhana Motherson International Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SANSERA,Sansera Engineering Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SARDAEN,Sarda Energy and Minerals Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SCHAEFFLER,Schaeffler India Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SCHNEIDER,Schneider Electric Infrastructure Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SCI,Shipping Corporation of India Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SHREECEM,Shree Cement Ltd.,True,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SHRIRAMFIN,Shriram Finance Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SHYAMMETL,Shyam Metalics and Energy Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ENRIN,Siemens Energy India Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SIEMENS,Siemens Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SIGNATURE,Signatureglobal (India) Ltd.,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SOBHA,Sobha Ltd.,False,Realty,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SOLARINDS,Solar Industries India Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SONACOMS,Sona BLW Precision Forgings Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+STARHEALTH,Star Health and Allied Insurance Company Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SBIN,State Bank of India,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SAIL,Steel Authority of India Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+STLTECH,Sterlite Technologies Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SUMICHEM,Sumitomo Chemical India Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SUNPHARMA,Sun Pharmaceutical Industries Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SUNTV,Sun TV Network Ltd.,False,Media Entertainment & Publication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SUNDARMFIN,Sundaram Finance Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SUPREMEIND,Supreme Industries Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SUZLON,Suzlon Energy Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SWANCORP,Swan Corp Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SWIGGY,Swiggy Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SYNGENE,Syngene International Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+SYRMA,Syrma SGS Technology Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TBOTEK,TBO Tek Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TDPOWERSYS,TD Power Systems Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TVSMOTOR,TVS Motor Company Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TATACAP,Tata Capital Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TATACHEM,Tata Chemicals Ltd.,False,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TATACOMM,Tata Communications Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TCS,Tata Consultancy Services Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TATACONSUM,Tata Consumer Products Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TATAELXSI,Tata Elxsi Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TATAINVEST,Tata Investment Corporation Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TMCV,Tata Motors Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TMPV,Tata Motors Passenger Vehicles Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TATAPOWER,Tata Power Co. Ltd.,True,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TATASTEEL,Tata Steel Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TATATECH,Tata Technologies Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TTML,Tata Teleservices (Maharashtra) Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TECHM,Tech Mahindra Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TECHNOE,Techno Electric & Engineering Company Ltd.,False,Construction,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TEGA,Tega Industries Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TEJASNET,Tejas Networks Ltd.,False,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TENNIND,Tenneco Clean Air India Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+THANGAMAYL,Thangamayil Jewellery Ltd.,False,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+NIACL,The New India Assurance Company Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+RAMCOCEM,The Ramco Cements Ltd.,False,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+THERMAX,Thermax Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TIMKEN,Timken India Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TITAGARH,Titagarh Rail Systems Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TITAN,Titan Company Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TORNTPHARM,Torrent Pharmaceuticals Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TORNTPOWER,Torrent Power Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TARIL,Transformers And Rectifiers (India) Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TRENT,Trent Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TRIDENT,Trident Ltd.,False,Textiles,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TRITURBINE,Triveni Turbine Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+TIINDIA,Tube Investments of India Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+UCOBANK,UCO Bank,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+UNOMINDA,UNO Minda Ltd.,True,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+UPL,UPL Ltd.,True,Chemicals,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+UTIAMC,UTI Asset Management Company Ltd.,False,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ULTRACEMCO,UltraTech Cement Ltd.,True,Construction Materials,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+UNIONBANK,Union Bank of India,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+UBL,United Breweries Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+UNITDSPR,United Spirits Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+URBANCO,Urban Company Ltd.,False,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+USHAMART,Usha Martin Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+VTL,Vardhman Textiles Ltd.,False,Textiles,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+VBL,Varun Beverages Ltd.,True,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+VAML,Vedanta Aluminium Metal Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+VISL,Vedanta Iron and Steel Ltd.,False,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+VEDL,Vedanta Ltd.,True,Metals & Mining,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+VOGL,Vedanta Oil and Gas Ltd.,False,Oil Gas & Consumable Fuels,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+VEDPOWER,Vedanta Power Ltd.,False,Power,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+VIJAYA,Vijaya Diagnostic Centre Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+VMM,Vishal Mega Mart Ltd.,True,Consumer Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+IDEA,Vodafone Idea Ltd.,True,Telecommunication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+VOLTAS,Voltas Ltd.,True,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+WAAREEENER,Waaree Energies Ltd.,True,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+WELCORP,Welspun Corp Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+WELSPUNLIV,Welspun Living Ltd.,False,Textiles,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+WHIRLPOOL,Whirlpool of India Ltd.,False,Consumer Durables,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+WIPRO,Wipro Ltd.,True,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+WOCKPHARMA,Wockhardt Ltd.,False,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+YESBANK,Yes Bank Ltd.,True,Financial Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ZFCVINDIA,ZF Commercial Vehicle Control Systems India Ltd.,False,Automobile and Auto Components,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ZEEL,Zee Entertainment Enterprises Ltd.,False,Media Entertainment & Publication,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ZENTEC,Zen Technologies Ltd.,False,Capital Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ZENSARTECH,Zensar Technolgies Ltd.,False,Information Technology,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ZYDUSLIFE,Zydus Lifesciences Ltd.,True,Healthcare,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ZYDUSWELL,Zydus Wellness Ltd.,False,Fast Moving Consumer Goods,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42
+ECLERX,eClerx Services Ltd.,False,Services,"[""NSE"", ""NIFTY500""]",NSE,2026-12-06 11:37:42

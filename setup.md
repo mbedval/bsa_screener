@@ -9,8 +9,9 @@ To ensure clean separation of data ingestion, baseline setup, and analysis compu
 ### Phase 0: Master Setup Baseline (Golden Metadata)
 - **Purpose**: Initialize database schema and load clean master metadata without downloading market data or running analysis.
 - **Commands**:
-  - `python3 initialmasterseeding.py -y` (Initial Sample Setup - max 5 tickers)
-  - `python3 fulldump.py -y` (Full Production Setup - 2,500+ master tickers, F&O masters)
+  - `python init.py` (Initializes SQLite schema and seeds full master datasets into `data/bsa_db.sqlite3`)
+  - `python init.py --reset` (Deletes any existing SQLite database and rebuilds schema + master data from scratch)
+  - `python init.py --offline` (Skips online NSE sync and seeds directly from cached `data/*.csv` files)
   - `python3 dump_database.py` (Dumps ONLY master setup metadata into `bsa_db_backup.sql`)
 - **Guaranteed State**:
   - Master metadata tables populated (`ticker_master`, `fno_stock_master`, `fno_index_master`, `sectors`, `watchlist`, `users`, `alternative_names`, `excluded_tickers`, `system_config`, `ticker_mappings`).
